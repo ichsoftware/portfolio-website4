@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ich | CS2 Settings</title>
+  <link rel="stylesheet" href="style2.css"/>
+  <link rel="icon" href="logos.jpg">
+</head>
+<body>
+  
+    <div id="particles-js"></div>
+    
+  <div class="container">
+    
+    <button class="config-button" id="download-config">Config</button>
+
+    <div class="main-grid">
+      <div class="left-column">
+        <div class="card">
+          <h3>Launch Options</h3>
+          <p>-high +cl_forcepreload 1 -novid -threads 13 -nojoy -noforcemaccel -noforcemspd -noforcemparms -freq 180 -tickrate 128 -d3d9ex -softparticlesdefaultoff +r_drawparticles 0 +violence_hblood 0</p>
+        </div>
+
+        <div class="card">
+          <h3>Crosshair</h3>
+          <p>CSGO-SKkzm-7Dm6o-EhGbH-m8e6C-roHGG</p>
+        </div>
+
+        <div class="card">
+            <h3>Viewmodel</h3>
+                <ul class="padding-settings">
+                    <li><span class="label">viewmodel_fov</span><span class="value">68</span></li>
+                    <li><span class="label">viewmodel_offset_x</span><span class="value">2.5</span></li>
+                    <li><span class="label">viewmodel_offset_y</span><span class="value">1</span></li>
+                    <li><span class="label">viewmodel_offset_z</span><span class="value">-1.7</span></li>
+                </ul>
+        </div>
+
+        <div class="card">
+          <h3>HUD</h3>
+          <p>cl_hud_color 1; safezone 1; safezonexy 0.906569</p>
+        </div>
+
+        <div class="card">
+            <h3>Radar</h3>
+                <ul class="padding-settings">
+                    <li><span class="label">cl_hud_radar_scale</span><span class="value">1</span></li>
+                    <li><span class="label">cl_radar_scale</span><span class="value">0.501526</span></li>
+                    <li><span class="label">cl_radar_rotate</span><span class="value">1</span></li>
+                    <li><span class="label">truecl_radar_icon_scale_min</span><span class="value">0.6</span></li>
+                </ul>
+        </div>
+      </div>
+
+      <!-- Sağ Sütun -->
+      <div class="right-column">
+        <div class="card">
+            <h3>Mouse Settings</h3>
+                <ul class="padding-settings">
+                    <li><span class="label">DPI</span><span class="value">600</span></li>
+                    <li><span class="label">Sensibility</span><span class="value">0.9</span></li>
+                    <li><span class="label">Zoom Multiplier</span><span class="value">0.8555</span></li>
+                    <li><span class="label">Polling Rate</span><span class="value">1000Hz</span></li>
+                    <li><span class="label">m_yaw</span><span class="value">0.022</span></li>
+                </ul>
+        </div>
+
+        <div class="card">
+            <h3>Image Settings</h3>
+                <ul class="padding-settings">
+                    <li><span class="label">Brightness</span><span class="value">%100</span></li>
+                    <li><span class="label">Scaling</span><span class="value">Stretched</span></li>
+                    <li><span class="label">Aspect Ratio</span><span class="value">1:1</span></li>
+                    <li><span class="label">Resolution</span><span class="value">1080x1080</span></li>
+                    <li><span class="label">Display Mode</span><span class="value">Fullscreen</span></li>
+                    <li><span class="label">Refresh Rate</span><span class="value">180hz</span></li>
+                </ul>
+        </div>
+
+        <div class="card">
+            <h3>Advanced Display</h3>
+                <ul class="padding-settings">
+                    <li><span class="label">Increase Player Contrast</span><span class="value">Enabled</span></li>
+                    <li><span class="label">Vertical Sync</span><span class="value">Disabled</span></li>
+                    <li><span class="label">Anti-Aliasing Mode</span><span class="value">2x MSAA</span></li>
+                    <li><span class="label">Universal Shadow Quality</span><span class="value">Low</span></li>
+                    <li><span class="label">Model / Texture Detail</span><span class="value">Low</span></li>
+                    <li><span class="label">Texture Filtering Mode</span><span class="value">Anisotropic Filtering 4X</span></li>
+                    <li><span class="label">Shader Detail</span><span class="value">Low</span></li>
+                    <li><span class="label">Particle Detail</span><span class="value">Low</span></li>
+                    <li><span class="label">Ambient Occlusion</span><span class="value">Disabled</span></li>
+                    <li><span class="label">High Dynamic Range</span><span class="value">Quality</span></li>
+                    <li><span class="label">FidelityFX Super Resolution</span><span class="value">Disabled (Highest Quality)</span></li>
+                    <li><span class="label">NVIDIA Reflex Low Latency</span><span class="value">Enabled</span></li>
+                </ul>
+        </div>
+    </div>
+</div>
+
+   <script>
+    window.addEventListener("keydown", function (e) {
+        if (e.key === "F12") e.preventDefault();
+        if (e.ctrlKey && e.shiftKey && (e.key === "I" || e.key === "J" || e.key === "C")) e.preventDefault();
+        if (e.ctrlKey && (e.key === "u" || e.key === "s" || e.key === "p" || e.key === "a")) e.preventDefault();
+        if (e.ctrlKey && e.shiftKey && e.key === "K") e.preventDefault();
+    });
+    window.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+    });
+    </script>
+
+    <script>
+  document.getElementById("download-config").addEventListener("click", function () {
+    const link = document.createElement("a");
+    link.href = "config.zip";
+    link.download = "config.zip";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  });
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+    particlesJS("particles-js", {
+      "particles": {
+        "number": {
+          "value": 80,
+          "density": { "enable": true, "value_area": 800 }
+        },
+        "color": { "value": "#ffffff" },
+        "shape": {
+          "type": "circle",
+          "stroke": { "width": 0, "color": "#000000" }
+        },
+        "opacity": {
+          "value": 0.3,
+          "random": true
+        },
+        "size": {
+          "value": 3,
+          "random": true
+        },
+        "line_linked": {
+          "enable": true,
+          "distance": 120,
+          "color": "#ffffff",
+          "opacity": 0.2,
+          "width": 1
+        },
+        "move": {
+          "enable": true,
+          "speed": 1
+        }
+      },
+      "interactivity": {
+        "events": {
+          "onhover": { "enable": true, "mode": "grab" },
+          "onclick": { "enable": true, "mode": "push" }
+        },
+        "modes": {
+          "grab": { "distance": 140, "line_linked": { "opacity": 0.5 } },
+          "push": { "particles_nb": 4 }
+        }
+      },
+      "retina_detect": true
+    });
+    </script>
+</body>
+</html>
